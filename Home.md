@@ -1,4 +1,4 @@
-## Welcome to the CESM Resource wiki for Paleoclimate modelers
+## Paleoclimate Resources for using CESM
 
 ## [CESM FAQs for Paleoclimate modelers](http://www.cesm.ucar.edu/models/paleo/faq/)
 ***
