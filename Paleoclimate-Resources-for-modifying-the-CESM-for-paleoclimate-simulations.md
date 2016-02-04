@@ -1,4 +1,4 @@
-## Paleoclimate Resources for modifying the CESM for paleoclimate simulations
+## 
 
 ## First stop .. [Paleoclimate FAQs](http://www.cesm.ucar.edu/models/paleo/faq/)
 ***
