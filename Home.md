@@ -1,6 +1,6 @@
 ## Welcome to the paleoToolkit wiki
 
-[FAQs](http://www.cesm.ucar.edu/models/paleo/faq/)
+[Paleo FAQs](http://www.cesm.ucar.edu/models/paleo/faq/)
 
 ***
 
