@@ -1,6 +1,7 @@
-## 
+## Frequently Asked Questions: CESM1.2 Paleosimulations
 
-## CESM for Paleoclimate [FAQs](http://www.cesm.ucar.edu/models/paleo/faq/)
+## For resources related to setting up CESM1 for paleoclimate simulations, go to [FAQs](http://www.cesm.ucar.edu/models/paleo/faq/)
+## Scripts and programs described in the FAQs are available in Codes of this Github.
 ***
 ## User Contributions 
 We invite users to contribute to this wiki by adding code, suggestions for alternate methods, corrections, or any helpful suggestions for other modelers who are attempting to use the CESM model for paleoclimate applications.
