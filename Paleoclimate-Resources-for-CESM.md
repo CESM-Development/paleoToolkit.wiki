@@ -1,6 +1,7 @@
 ### CESM1.2 Paleoclimate Documentation
 
-* [Documentation](http://www.cesm.ucar.edu/models/paleo/faq/)
+* [Documentation FAQ](http://www.cesm.ucar.edu/models/paleo/faq/)
+* [Documentation DT-CESM1.2 Recipe](http:/github.com/CESM-Development/paleoToolkit/tree/master/cesm1_2/)
 * [Scripts/Codes](https://github.com/CESM-Development/paleoToolkit/tree/master)
 
 
